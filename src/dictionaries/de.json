@@ -8,13 +8,14 @@
     "contact": "Kontakt"
   },
   "hero": {
-    "role": "Mitgründer und CTO von aiLearning · Gründer von Space Gray MX",
-    "tagline_a": "Ich baue Teams aus KI-Agenten,",
-    "tagline_b": "die wie Mitarbeitende arbeiten.",
+    "role": "AI Partner · Mitgründer und CTO von aiLearning · Gründer von Space Gray MX",
+    "tagline_a": "Ich bringe KI zum Arbeiten",
+    "tagline_b": "mitten in Ihrem Unternehmen.",
     "cta_book": "Gespräch buchen",
     "copy_email": "E-Mail kopieren",
     "copied": "E-Mail kopiert",
-    "location": "Mexiko-Stadt"
+    "location": "Mexiko-Stadt",
+    "sub": "Ich entwerfe, baue und betreibe KI-Agenten, die Ihre Kunden betreuen, Ihre Prozesse dokumentieren und die Routinearbeit erledigen. In wenigen Wochen produktiv, mit messbaren Ergebnissen."
   },
   "about": {
     "label": "Über mich",
@@ -41,8 +42,8 @@
       },
       {
         "id": "implementacion",
-        "name": "Individuelles Agententeam",
-        "desc": "4–8 Wochen · im Live-Betrieb, Ihr Team geschult"
+        "name": "AI Partner: maßgeschneiderte Agenten",
+        "desc": "4–8 Wochen + Monatsplan · produktiv und jeden Monat besser"
       },
       {
         "id": "conferencia",
@@ -131,5 +132,128 @@
     "tagline": "KI-Agenten sind die neuen Mitarbeitenden.",
     "rights": "Made in Mexico.",
     "privacy": "Datenschutz"
+  },
+  "proof": {
+    "items": [
+      {
+        "value": "114",
+        "label": "Lektionen in 2 Tagen mit Agenten"
+      },
+      {
+        "value": "×30",
+        "label": "Umsatz in 3 Monaten bei Space Gray MX"
+      },
+      {
+        "value": "−66 %",
+        "label": "operative Last bei PEMEX"
+      },
+      {
+        "value": "2.000+",
+        "label": "Menschen im Publikum"
+      }
+    ]
+  },
+  "uses": {
+    "label": "Was KI in Ihrem Unternehmen leisten kann",
+    "intro": "Keine Ideen: Systeme, die ich bereits gebaut habe und die laufen.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Kunden per WhatsApp betreuen",
+        "desc": "Ein Agent antwortet, erstellt Angebote und bucht Termine rund um die Uhr. Bei Bedarf übergibt er an einen Menschen und informiert Sie.",
+        "proof": "Im Einsatz bei einem Schulungsanbieter für Steuerberater und in einer Restaurant-Demo."
+      },
+      {
+        "icon": "phone",
+        "title": "Anrufe annehmen und zurückrufen",
+        "desc": "Ein Sprachassistent nimmt außerhalb der Geschäftszeiten ab, notiert Nachrichten und schickt Ihnen alles per WhatsApp.",
+        "proof": "Orión, mein persönlicher Assistent, macht das jeden Tag."
+      },
+      {
+        "icon": "doc",
+        "title": "Abläufe in Handbücher verwandeln",
+        "desc": "Ein Agent interviewt Ihr Team per Sprache und macht aus jedem Prozess ein Handbuch, das KI ausführen kann.",
+        "proof": "SOP Express, aktuell in einer US-Steuerkanzlei."
+      },
+      {
+        "icon": "send",
+        "title": "Kampagnen, die nicht nach Masse wirken",
+        "desc": "CRM und WhatsApp-Kampagnen an Tausende Kontakte, mit sicherem Tempo, Nachfassen und Anmeldung per Klick.",
+        "proof": "Lumbrera nutzt es für seine Masterclass und den Lehrgang 2027."
+      },
+      {
+        "icon": "wave",
+        "title": "Meetings, die zu Aufgaben werden",
+        "desc": "Aufnehmen, transkribieren, Aufgaben, Verantwortliche und Entscheidungen erkennen. Dann alle Meetings auf einmal befragen.",
+        "proof": "Oído, meine eigene App, in jedem Meeting im Einsatz."
+      },
+      {
+        "icon": "film",
+        "title": "Content auf Autopilot",
+        "desc": "Eine Fabrik, die schreibt, mit Ihrer geklonten Stimme spricht und Kurzvideos schneidet.",
+        "proof": "Shorts-Fabrik: ein Video für unter 1 US$."
+      }
+    ]
+  },
+  "now": {
+    "label": "Woran ich gerade arbeite",
+    "items": [
+      {
+        "when": "Dez. 2026",
+        "title": "AI Partner einer US-Steuerkanzlei",
+        "desc": "Wir dokumentieren ihre Prozesse mit einem Interview-Agenten und setzen Agenten auf ihre bestehenden Tools.",
+        "href": ""
+      },
+      {
+        "when": "17. Dez. 2026",
+        "title": "Masterclass „KI für Steuerberater“",
+        "desc": "Mit Lumbrera, kostenlos auf Zoom: was eine Kanzlei heute an KI abgeben kann.",
+        "href": "https://soylumbrera.com/masterclass"
+      },
+      {
+        "when": "Dez. 2026",
+        "title": "ContabiCon 2026 · Huatulco",
+        "desc": "Workshop „Ihr Büro, mit KI“ für Kanzleiinhaber: Teams im Live-Wettbewerb und eine KI-Jury, die jede Aufgabe prüft.",
+        "href": ""
+      },
+      {
+        "when": "Nov. 2026",
+        "title": "Kurs „Autopilot“",
+        "desc": "90 Minuten über KI und agentische Systeme für freie Berufe, mit Partneruniversitäten.",
+        "href": "https://jeshuasalazar.com/piloto-automatico"
+      },
+      {
+        "when": "Nov. 2026",
+        "title": "Sustreator",
+        "desc": "Ein Live-Multiplayer-Spiel für Events: Teams investieren 1 Mio. US$ in Energie per Smartphone.",
+        "href": "https://vjlstudio.com"
+      }
+    ]
+  },
+  "method": {
+    "label": "So arbeite ich",
+    "steps": [
+      {
+        "title": "Diagnose",
+        "desc": "20 Min., kostenlos. Wir finden den Prozess, der Sie am meisten Zeit oder Geld kostet."
+      },
+      {
+        "title": "Agenten-Landkarte",
+        "desc": "Ich plane, welche Agenten Sie brauchen, mit welchen Tools und wie viel Sie sparen."
+      },
+      {
+        "title": "Umsetzung",
+        "desc": "4–8 Wochen. Produktiv, verbunden mit Ihren Tools, Ihr Team geschult."
+      },
+      {
+        "title": "AI Partner",
+        "desc": "Ein Monatsplan, um Ihre Agenten zu warten, zu messen und zu verbessern."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Welcher Prozess kostet Sie am meisten Zeit?",
+    "subtitle": "In 20 Minuten sage ich Ihnen, was ein Agent für Sie tun kann. Kostenlos.",
+    "button": "Kostenlose Diagnose buchen"
   }
 }

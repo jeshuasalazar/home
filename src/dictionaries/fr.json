@@ -8,13 +8,14 @@
     "contact": "Contact"
   },
   "hero": {
-    "role": "Cofondateur et CTO d'aiLearning · Fondateur de Space Gray MX",
-    "tagline_a": "Je construis des équipes d'agents IA",
-    "tagline_b": "qui travaillent comme des employés.",
+    "role": "AI Partner · Cofondateur et CTO d'aiLearning · Fondateur de Space Gray MX",
+    "tagline_a": "Je mets l'IA au travail",
+    "tagline_b": "au cœur de votre entreprise.",
     "cta_book": "Réserver un appel",
     "copy_email": "Copier l'e-mail",
     "copied": "E-mail copié",
-    "location": "Mexico"
+    "location": "Mexico",
+    "sub": "Je conçois, construis et opère des agents IA qui servent vos clients, documentent vos processus et prennent en charge le travail répétitif. En production en quelques semaines, avec des résultats mesurables."
   },
   "about": {
     "label": "À propos",
@@ -41,8 +42,8 @@
       },
       {
         "id": "implementacion",
-        "name": "Équipe d'agents sur mesure",
-        "desc": "4–8 semaines · en production, votre équipe formée"
+        "name": "AI Partner : agents sur mesure",
+        "desc": "4–8 semaines + forfait mensuel · en production et en progrès chaque mois"
       },
       {
         "id": "conferencia",
@@ -131,5 +132,128 @@
     "tagline": "Les agents IA sont les nouveaux employés.",
     "rights": "Made in Mexico.",
     "privacy": "Confidentialité"
+  },
+  "proof": {
+    "items": [
+      {
+        "value": "114",
+        "label": "cours publiés en 2 jours avec des agents"
+      },
+      {
+        "value": "×30",
+        "label": "ventes en 3 mois chez Space Gray MX"
+      },
+      {
+        "value": "−66 %",
+        "label": "charge opérationnelle chez PEMEX"
+      },
+      {
+        "value": "2 000+",
+        "label": "personnes dans le public"
+      }
+    ]
+  },
+  "uses": {
+    "label": "Ce que l'IA peut faire pour votre entreprise",
+    "intro": "Pas des idées : des systèmes que j'ai déjà construits et qui fonctionnent.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Servir vos clients sur WhatsApp",
+        "desc": "Un agent répond, chiffre et prend rendez-vous 24 h/24. Si besoin, il passe la conversation à une personne et vous prévient.",
+        "proof": "En service pour une société de formation comptable et dans une démo de restaurant."
+      },
+      {
+        "icon": "phone",
+        "title": "Répondre et rappeler",
+        "desc": "Un assistant vocal décroche hors horaires, prend les messages et vous envoie tout par écrit sur WhatsApp.",
+        "proof": "Orión, mon assistant personnel, le fait chaque jour."
+      },
+      {
+        "icon": "doc",
+        "title": "Transformer vos opérations en procédures",
+        "desc": "Un agent interroge votre équipe à l'oral et transforme chaque processus en procédure exécutable par l'IA.",
+        "proof": "SOP Express, aujourd'hui dans un cabinet comptable aux États-Unis."
+      },
+      {
+        "icon": "send",
+        "title": "Des campagnes qui ne semblent pas de masse",
+        "desc": "CRM et campagnes WhatsApp vers des milliers de contacts, avec un rythme sûr, des relances et une inscription en un clic.",
+        "proof": "Lumbrera l'utilise pour sa masterclass et son diplôme 2027."
+      },
+      {
+        "icon": "wave",
+        "title": "Des réunions qui deviennent des tâches",
+        "desc": "Enregistre, transcrit et extrait tâches, responsables et décisions. Puis interrogez toutes vos réunions à la fois.",
+        "proof": "Oído, mon application, utilisée à chaque réunion."
+      },
+      {
+        "icon": "film",
+        "title": "Du contenu en pilote automatique",
+        "desc": "Une usine qui écrit, narre avec votre voix clonée et monte des vidéos courtes pour vos réseaux.",
+        "proof": "Usine de Shorts : une vidéo pour moins de 1 US$."
+      }
+    ]
+  },
+  "now": {
+    "label": "Sur quoi je travaille",
+    "items": [
+      {
+        "when": "Déc. 2026",
+        "title": "AI Partner d'un cabinet comptable américain",
+        "desc": "Nous documentons leurs processus avec un agent intervieweur et déployons des agents sur les outils qu'ils utilisent déjà.",
+        "href": ""
+      },
+      {
+        "when": "17 déc. 2026",
+        "title": "Masterclass « IA pour comptables »",
+        "desc": "Avec Lumbrera, gratuite sur Zoom : quoi déléguer à l'IA dans un cabinet.",
+        "href": "https://soylumbrera.com/masterclass"
+      },
+      {
+        "when": "Déc. 2026",
+        "title": "ContabiCon 2026 · Huatulco",
+        "desc": "Atelier « Votre bureau, avec l'IA » pour dirigeants de cabinets comptables : équipes en compétition en direct et un juge IA qui valide chaque défi.",
+        "href": ""
+      },
+      {
+        "when": "Nov. 2026",
+        "title": "Cours « Pilote automatique »",
+        "desc": "90 minutes sur l'IA et les systèmes agentiques pour les services professionnels, avec des universités partenaires.",
+        "href": "https://jeshuasalazar.com/piloto-automatico"
+      },
+      {
+        "when": "Nov. 2026",
+        "title": "Sustreator",
+        "desc": "Un jeu multijoueur en direct pour les événements : des équipes investissent 1 M US$ dans l'énergie depuis leur téléphone.",
+        "href": "https://vjlstudio.com"
+      }
+    ]
+  },
+  "method": {
+    "label": "Ma méthode",
+    "steps": [
+      {
+        "title": "Diagnostic",
+        "desc": "20 min, gratuit. Nous trouvons le processus qui vous coûte le plus de temps ou d'argent."
+      },
+      {
+        "title": "Carte des agents",
+        "desc": "Je conçois les agents nécessaires, avec quels outils et combien vous économiserez."
+      },
+      {
+        "title": "Construction",
+        "desc": "4–8 semaines. En production, connecté à vos outils, avec votre équipe formée."
+      },
+      {
+        "title": "AI Partner",
+        "desc": "Un forfait mensuel pour maintenir, mesurer et améliorer vos agents."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Quel processus vous prend le plus de temps ?",
+    "subtitle": "En 20 minutes, je vous dis ce qu'un agent peut faire pour vous. Gratuit.",
+    "button": "Réserver un diagnostic gratuit"
   }
 }

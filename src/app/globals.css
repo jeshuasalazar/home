@@ -432,6 +432,75 @@
   .field:focus { outline: none; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.5); }
   select.field option { background: #1c1c1e; }
 
+
+  /* Cifras de prueba */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 0.625rem;
+    background: var(--color-fill);
+    box-shadow: inset 0 0 0 1px var(--color-sep);
+    overflow: hidden;
+  }
+  @media (min-width: 40rem) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .stat { padding: 1rem 0.75rem; text-align: center; box-shadow: inset -1px -1px 0 var(--color-sep); }
+  .stat-v { display: block; font-size: clamp(1.6rem, 6vw, 2rem); font-weight: 600; line-height: 1; letter-spacing: -0.01em; }
+  .stat-l { display: block; margin-top: 0.45rem; font-family: var(--font-mono); font-size: 0.62rem; line-height: 1.35; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-label-3); }
+
+  /* Qué puede hacer la IA */
+  .uses { display: grid; gap: 0.75rem; }
+  @media (min-width: 36rem) { .uses { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .use {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    padding: 1rem;
+    border-radius: 0.625rem;
+    background: var(--color-fill);
+    box-shadow: inset 0 0 0 1px var(--color-sep);
+  }
+  .proof {
+    margin-top: auto;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--color-sep);
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    line-height: 1.45;
+    color: var(--color-label-2);
+  }
+  .proof::before { content: "✓ "; color: var(--color-label); }
+
+  /* En qué estoy ahora */
+  .feed { position: relative; display: grid; gap: 1.25rem; padding-inline-start: 1.25rem; }
+  .feed::before { content: ""; position: absolute; inset-block: 0.4rem; inset-inline-start: 0.28rem; width: 1px; background: linear-gradient(var(--color-label-3), transparent); }
+  .feed > li { position: relative; }
+  .feed > li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: -1.25rem;
+    top: 0.35rem;
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 999px;
+    background: var(--color-bg);
+    box-shadow: inset 0 0 0 1.5px var(--color-label-2);
+  }
+  .feed > li:first-child::before { background: var(--color-label); box-shadow: 0 0 12px rgb(255 255 255 / 0.5); }
+
+  /* Método */
+  .steps { display: grid; gap: 0.75rem; }
+  @media (min-width: 36rem) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .step { padding: 1rem; border-radius: 0.625rem; box-shadow: inset 0 0 0 1px var(--color-sep); }
+
+  /* Cierre */
+  .cta-final {
+    padding: 2.25rem 1.25rem;
+    border-radius: 0.875rem;
+    text-align: center;
+    background: radial-gradient(120% 140% at 50% 0%, rgb(255 255 255 / 0.09), transparent 70%), var(--color-fill);
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12);
+  }
+
   .prose-link {
     color: var(--color-label);
     text-decoration: underline;

@@ -1,25 +1,26 @@
 {
   "meta": {
-    "title": "Jeshua Salazar · Consultor en Inteligencia Artificial y Agentes de IA en México",
-    "description": "Jeshua Salazar, cofundador y CTO de aiLearning y fundador de Space Gray MX. Llevo la IA a producción dentro de empresas: agentes, integraciones y resultados medibles. Conferencias y consultoría en México."
+    "title": "Jeshua Salazar · Pongo a la IA a trabajar en tu negocio | Agentes de IA en México",
+    "description": "Jeshua Salazar diseña, construye y opera agentes de IA para empresas: WhatsApp 24/7, llamadas, procesos documentados, campañas y contenido. AI Partner, cofundador de aiLearning y conferencista en México."
   },
   "nav": {
     "home": "Inicio",
     "contact": "Contacto"
   },
   "hero": {
-    "role": "Cofundador y CTO de aiLearning · Fundador de Space Gray MX",
-    "tagline_a": "Construyo equipos de agentes de IA",
-    "tagline_b": "que trabajan como empleados.",
+    "role": "AI Partner · Cofundador y CTO de aiLearning · Fundador de Space Gray MX",
+    "tagline_a": "Pongo a la IA a trabajar",
+    "tagline_b": "dentro de tu negocio.",
     "cta_book": "Agendar llamada",
     "copy_email": "Copiar correo",
     "copied": "Correo copiado",
-    "location": "Ciudad de México"
+    "location": "Ciudad de México",
+    "sub": "Diseño, construyo y opero agentes de IA que atienden a tus clientes, documentan tus procesos y ejecutan el trabajo repetitivo. En producción en semanas, con resultados que se miden."
   },
   "about": {
     "label": "Sobre mí",
     "paragraphs": [
-      "Llevo la IA a producción dentro de las empresas. Me siento con los directivos para encontrar el proceso que más valor tiene, diseño la integración, orquesto modelos y agentes con reglas que hacen auditable cada resultado, y mido el retorno en semanas, no en meses.",
+      "Llevo la IA a producción dentro de las empresas. Me siento con los dueños y directivos para encontrar el proceso que más valor tiene, diseño la integración, orquesto modelos y agentes con reglas que hacen auditable cada resultado, y mido el retorno en semanas, no en meses.",
       "Soy emprendedor. Cofundé [aiLearning](https://ailearning.mx), la plataforma de aprendizaje de IA hecha en México, que operamos tres personas y un equipo de agentes; ahí un pipeline con varios modelos publicó 114 clases en 2 días. Fundé Space Gray MX, un marketplace de MacBooks certificadas que multiplicó sus ventas 30 veces en 3 meses. Y doy conferencias sobre cómo dirigir agentes.",
       "Antes, en PEMEX corporativo, convertí necesidades operativas en requerimientos con IA generativa y el equipo redujo 66 % su carga. Fui embajador de Talent Land frente a más de 2,000 personas. Soy egresado del IPN y trabajo en español e inglés."
     ]
@@ -41,8 +42,8 @@
       },
       {
         "id": "implementacion",
-        "name": "Equipo de agentes a la medida",
-        "desc": "4–8 semanas · en producción y con tu equipo capacitado"
+        "name": "AI Partner: agentes a la medida",
+        "desc": "4–8 semanas + mensualidad · en producción y mejorando cada mes"
       },
       {
         "id": "conferencia",
@@ -131,5 +132,128 @@
     "tagline": "Los agentes de IA son los nuevos empleados.",
     "rights": "Hecho en México.",
     "privacy": "Privacidad"
+  },
+  "proof": {
+    "items": [
+      {
+        "value": "114",
+        "label": "clases publicadas en 2 días con agentes"
+      },
+      {
+        "value": "×30",
+        "label": "ventas en 3 meses en Space Gray MX"
+      },
+      {
+        "value": "−66 %",
+        "label": "carga operativa en PEMEX"
+      },
+      {
+        "value": "2,000+",
+        "label": "personas en escenario"
+      }
+    ]
+  },
+  "uses": {
+    "label": "Qué puede hacer la IA en tu negocio",
+    "intro": "No son ideas: son sistemas que ya construí y están funcionando.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Atender a tus clientes por WhatsApp",
+        "desc": "Un agente responde, cotiza y agenda las 24 horas. Cuando hace falta, pasa la conversación a una persona y te avisa.",
+        "proof": "Opera para una capacitadora de contadores y en la demo de un restaurante."
+      },
+      {
+        "icon": "phone",
+        "title": "Contestar y devolver llamadas",
+        "desc": "Un asistente con voz atiende fuera de horario, toma recados y te deja todo por escrito en WhatsApp.",
+        "proof": "Orión, mi asistente personal, lo hace todos los días."
+      },
+      {
+        "icon": "doc",
+        "title": "Convertir tu operación en manuales",
+        "desc": "Un agente entrevista a tu equipo por voz y convierte cada proceso en un manual que la IA puede ejecutar.",
+        "proof": "SOP Express, hoy en un despacho contable de EE. UU."
+      },
+      {
+        "icon": "send",
+        "title": "Campañas que no se sienten masivas",
+        "desc": "CRM y campañas por WhatsApp a miles de contactos, con ritmo seguro, seguimiento y registro en un clic.",
+        "proof": "Lo usa Lumbrera para su masterclass y su diplomado 2027."
+      },
+      {
+        "icon": "wave",
+        "title": "Juntas que se vuelven tareas",
+        "desc": "Graba, transcribe y saca tareas, responsables y decisiones. Después le preguntas a todas tus reuniones a la vez.",
+        "proof": "Oído, app propia que uso en cada reunión."
+      },
+      {
+        "icon": "film",
+        "title": "Contenido en piloto automático",
+        "desc": "Una fábrica que escribe, narra con tu voz clonada y edita videos cortos para tus redes.",
+        "proof": "Fábrica de Shorts: un video por menos de US$1."
+      }
+    ]
+  },
+  "now": {
+    "label": "En qué estoy ahora",
+    "items": [
+      {
+        "when": "Dic 2026",
+        "title": "AI Partner de un despacho contable en EE. UU.",
+        "desc": "Documentamos sus procesos con un agente entrevistador y montamos sus agentes sobre las herramientas que ya usa.",
+        "href": ""
+      },
+      {
+        "when": "17 dic 2026",
+        "title": "Masterclass «IA para contadores»",
+        "desc": "Con Lumbrera, gratis por Zoom: qué delegar hoy a la IA en un despacho.",
+        "href": "https://soylumbrera.com/masterclass"
+      },
+      {
+        "when": "Dic 2026",
+        "title": "ContabiCon 2026 · Huatulco",
+        "desc": "Taller «Tu oficina, con IA» para dueños de firmas contables: equipos compitiendo en vivo y un juez de IA que valida cada reto.",
+        "href": ""
+      },
+      {
+        "when": "Nov 2026",
+        "title": "Clase «Piloto automático»",
+        "desc": "90 minutos sobre IA y sistemas agénticos para servicios profesionales, con universidades aliadas.",
+        "href": "https://jeshuasalazar.com/piloto-automatico"
+      },
+      {
+        "when": "Nov 2026",
+        "title": "Sustreator",
+        "desc": "Juego multijugador en vivo para eventos: equipos invierten US$1M en energías desde su celular.",
+        "href": "https://vjlstudio.com"
+      }
+    ]
+  },
+  "method": {
+    "label": "Cómo trabajo",
+    "steps": [
+      {
+        "title": "Diagnóstico",
+        "desc": "20 min, gratis. Encontramos el proceso que más tiempo o dinero te cuesta."
+      },
+      {
+        "title": "Mapa de agentes",
+        "desc": "Diseño qué agentes necesitas, con qué herramientas y cuánto vas a ahorrar."
+      },
+      {
+        "title": "Construcción",
+        "desc": "4–8 semanas. En producción, conectado a lo que ya usas y con tu equipo capacitado."
+      },
+      {
+        "title": "AI Partner",
+        "desc": "Una mensualidad para mantener, medir y mejorar tus agentes mes con mes."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Qué proceso te quita más tiempo?",
+    "subtitle": "En 20 minutos te digo qué puede hacer un agente por ti. Sin costo.",
+    "button": "Agendar diagnóstico gratis"
   }
 }

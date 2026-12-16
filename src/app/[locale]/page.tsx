@@ -3,7 +3,7 @@ import Actions from "@/components/Actions";
 import { serviceIcons } from "@/components/serviceMeta";
 import Clock from "@/components/Clock";
 import CodeScene from "@/components/CodeScene";
-import { Chevron, LinkedIn, Mail } from "@/components/Icons";
+import { Chat, Chevron, Doc, Film, LinkedIn, Mail, Phone, Send, Wave } from "@/components/Icons";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { bookingHref, type ServiceId, site } from "@/lib/site";
 
@@ -31,6 +31,8 @@ const stack: { name: string; path?: string; mono?: string }[] = [
   { name: "Cloudflare", path: siCloudflare.path },
   { name: "GitHub", path: siGithub.path },
 ];
+
+const useIcons = { chat: Chat, phone: Phone, doc: Doc, send: Send, wave: Wave, film: Film } as const;
 
 // Convierte [texto](url) en enlaces.
 function Rich({ text }: { text: string }) {
@@ -94,6 +96,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           {d.hero.tagline_a} <span className="cursor font-light text-[var(--color-label-2)]">{d.hero.tagline_b}</span>
         </p>
 
+        <p className="enter mt-5 max-w-md text-[1rem] font-light leading-relaxed text-[var(--color-label-2)]" style={vars({ "--i": 3 })}>
+          {d.hero.sub}
+        </p>
+
         <div className="enter mt-8 flex w-full justify-center" style={vars({ "--i": 4 })}>
           <Actions dict={d.hero} />
         </div>
@@ -122,27 +128,105 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </a>
           </li>
         </ul>
+        <ul className="stats enter mt-10 w-full" style={vars({ "--i": 6 })}>
+          {d.proof.items.map((st) => (
+            <li key={st.label} className="stat">
+              <span className="stat-v">{st.value}</span>
+              <span className="stat-l">{st.label}</span>
+            </li>
+          ))}
+        </ul>
       </header>
 
       <div className="col mt-16 grid grid-cols-[minmax(0,1fr)] gap-14 sm:mt-20">
-        {/* Sobre mí */}
-        <section aria-labelledby="sobre-mi" className="reveal">
-          <h2 id="sobre-mi" className="label mb-3 px-1">
-            <span className="text-[var(--color-label-2)]">01</span> {d.about.label}
+        {/* Qué puede hacer la IA en tu negocio */}
+        <section aria-labelledby="usos" className="reveal">
+          <h2 id="usos" className="label mb-3 px-1">
+            <span className="text-[var(--color-label-2)]">01</span>{" "}
+            {d.uses.label}
           </h2>
-          <div className="grid gap-4 px-1 text-[1.06rem] font-light leading-relaxed text-[var(--color-label-2)]">
-            {d.about.paragraphs.map((p) => (
-              <p key={p.slice(0, 24)}>
-                <Rich text={p} />
-              </p>
-            ))}
-          </div>
+          <p className="mb-4 px-1 text-[1.06rem] font-light leading-relaxed text-[var(--color-label-2)]">
+            {d.uses.intro}
+          </p>
+          <ul className="uses">
+            {d.uses.items.map((u) => {
+              const Icon = useIcons[u.icon as keyof typeof useIcons];
+              return (
+                <li key={u.title} className="use">
+                  <span className="tile">
+                    <Icon className="size-[1.1rem]" />
+                  </span>
+                  <p className="text-[0.92rem] font-medium uppercase leading-snug tracking-[0.05em]">
+                    {u.title}
+                  </p>
+                  <p className="text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">
+                    {u.desc}
+                  </p>
+                  <p className="proof">{u.proof}</p>
+                </li>
+              );
+            })}
+          </ul>
         </section>
-
+        {/* En qué estoy ahora */}
+        <section aria-labelledby="ahora" className="reveal">
+          <h2 id="ahora" className="label mb-4 px-1">
+            <span className="text-[var(--color-label-2)]">02</span>{" "}
+            {d.now.label}
+          </h2>
+          <ul className="feed">
+            {d.now.items.map((n) => (
+              <li key={n.title}>
+                <p className="mono text-[0.66rem] uppercase tracking-[0.12em] text-[var(--color-label-3)]">
+                  {n.when}
+                </p>
+                <p className="mt-1 text-[0.95rem] font-medium uppercase leading-snug tracking-[0.04em]">
+                  {n.href ? (
+                    <a
+                      href={n.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="prose-link"
+                    >
+                      {n.title} ↗
+                    </a>
+                  ) : (
+                    n.title
+                  )}
+                </p>
+                <p className="mt-1 text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">
+                  {n.desc}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+        {/* Cómo trabajo */}
+        <section aria-labelledby="metodo" className="reveal">
+          <h2 id="metodo" className="label mb-3 px-1">
+            <span className="text-[var(--color-label-2)]">03</span>{" "}
+            {d.method.label}
+          </h2>
+          <ol className="steps">
+            {d.method.steps.map((st, i) => (
+              <li key={st.title} className="step">
+                <p className="mono text-[0.66rem] uppercase tracking-[0.12em] text-[var(--color-label-3)]">
+                  {String(i + 1).padStart(2, "0")}
+                </p>
+                <p className="mt-1 text-[0.95rem] font-medium uppercase tracking-[0.05em]">
+                  {st.title}
+                </p>
+                <p className="mt-1 text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">
+                  {st.desc}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
         {/* Servicios: lista agrupada */}
         <section id="servicios" aria-labelledby="servicios-t" className="reveal scroll-mt-8">
           <h2 id="servicios-t" className="label mb-3 px-1">
-            <span className="text-[var(--color-label-2)]">02</span> {d.services.label}
+            <span className="text-[var(--color-label-2)]">04</span> {d.services.label}
           </h2>
           <div className="list">
             {d.services.items.map((s) => {
@@ -167,11 +251,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             })}
           </div>
         </section>
-
         {/* Trabajo: tarjetas deslizables */}
         <section aria-labelledby="trabajo" className="reveal">
           <h2 id="trabajo" className="label mb-3 px-1">
-            <span className="text-[var(--color-label-2)]">03</span> {d.work.label}
+            <span className="text-[var(--color-label-2)]">05</span> {d.work.label}
           </h2>
           <ul className="rail">
             {d.work.items.map((w, i) => (
@@ -196,11 +279,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             ))}
           </ul>
         </section>
-
+        {/* Sobre mí */}
+        <section aria-labelledby="sobre-mi" className="reveal">
+          <h2 id="sobre-mi" className="label mb-3 px-1">
+            <span className="text-[var(--color-label-2)]">06</span> {d.about.label}
+          </h2>
+          <div className="grid gap-4 px-1 text-[1.06rem] font-light leading-relaxed text-[var(--color-label-2)]">
+            {d.about.paragraphs.map((p) => (
+              <p key={p.slice(0, 24)}>
+                <Rich text={p} />
+              </p>
+            ))}
+          </div>
+        </section>
         {/* Herramientas: Dock */}
         <section aria-labelledby="stack" className="reveal">
           <h2 id="stack" className="label mb-5 px-1">
-            <span className="text-[var(--color-label-2)]">04</span> {d.stack.label}
+            <span className="text-[var(--color-label-2)]">07</span> {d.stack.label}
           </h2>
           <div className="pt-10">
             <ul className="dock">
@@ -225,6 +320,29 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </ul>
           </div>
         </section>
+        {/* Cierre */}
+        <section aria-labelledby="cierre" className="reveal cta-final">
+          <h2
+            id="cierre"
+            className="text-[clamp(1.3rem,5vw,1.75rem)] font-medium uppercase leading-[1.15] tracking-[0.02em]"
+          >
+            {d.cta.title}
+          </h2>
+          <p className="mx-auto mt-3 max-w-sm text-[1rem] font-light leading-relaxed text-[var(--color-label-2)]">
+            {d.cta.subtitle}
+          </p>
+          <a
+            href={bookingHref("diagnostico", locale)}
+            target="_blank"
+            rel="noopener"
+            className="btn btn-primary mt-6 inline-flex"
+          >
+            {d.cta.button}
+          </a>
+        </section>
+
+
+
       </div>
     </div>
   );
