@@ -1,0 +1,45 @@
+---
+title: "Agente de WhatsApp con IA que atiende, cotiza y agenda 24/7"
+summary: "Cómo construyo agentes de WhatsApp con IA para negocios: responden en segundos, cotizan, reservan y pasan la conversación a una persona cuando hace falta."
+year: 2026
+status: published
+role: "Diseño, desarrollo y puesta en producción"
+problem: "Los negocios pierden ventas porque nadie contesta WhatsApp fuera de horario o tarda horas en responder."
+outcomes:
+  - "Respuesta en segundos, a cualquier hora."
+  - "Pase a una persona con aviso inmediato al dueño."
+  - "Panel del dueño desde el mismo WhatsApp: pausar, tomar y cerrar conversaciones."
+technologies:
+  - "Claude"
+  - "WhatsApp Business API"
+  - "Kapso"
+  - "Railway"
+featured: false
+order: 10
+updatedAt: "2026-12-16"
+---
+
+## El reto
+
+En la mayoría de los negocios, WhatsApp es el mostrador. Si nadie contesta en los primeros minutos, el cliente le escribe a la competencia. Contratar a alguien 24/7 no es viable para una pyme.
+
+## La solución
+
+Un agente de IA conectado a la API oficial de WhatsApp Business que conoce el menú o catálogo, los precios, el horario y las políticas del negocio. Responde, cotiza y agenda; si la pregunta se sale de lo que sabe, o el cliente pide hablar con alguien, **pasa la conversación a una persona** y avisa al dueño por WhatsApp.
+
+![Cómo funciona el agente: el cliente escribe, el agente responde y agenda, y si hace falta pasa a una persona.](/img/articulos/diagrama-whatsapp.webp)
+
+Para mostrarlo construí **Brasero 54**, un restaurante de demostración con sitio web y agente propio. El sitio lleva un botón para preguntarle al asistente, y el agente toma reservas para grupos y pedidos.
+
+![Sitio de demostración de Brasero 54, con el acceso al asistente de WhatsApp.](/img/articulos/brasero-sitio.webp)
+![Versión móvil: reservar, ver el menú o escribir por WhatsApp.](/img/articulos/brasero-movil.webp)
+
+## Lo que lo hace confiable
+
+- **Panel del dueño por WhatsApp**: escribe *panel* y puede probar el agente como cliente, ver pendientes, pausar o retomar una conversación.
+- **Pruebas de conducta** con el modelo real antes de cada cambio: horario, precios, pases a persona.
+- **Memoria corta y caché** para que cada respuesta cueste centavos.
+
+## Dónde ya trabaja
+
+El mismo patrón atiende a los alumnos de una capacitadora de contadores y fue la demo en vivo del taller de ContabiCon 2026. Si quieres uno para tu negocio, empieza con un [diagnóstico gratis](https://cal.com/jeshuasalazar/diagnostico).

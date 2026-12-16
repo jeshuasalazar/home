@@ -161,39 +161,46 @@
         "icon": "chat",
         "title": "Atender a tus clientes por WhatsApp",
         "desc": "Un agente responde, cotiza y agenda las 24 horas. Cuando hace falta, pasa la conversación a una persona y te avisa.",
-        "proof": "Opera para una capacitadora de contadores y en la demo de un restaurante."
+        "proof": "Opera para una capacitadora de contadores y en la demo de un restaurante.",
+        "href": "proyectos/agente-whatsapp-con-ia"
       },
       {
         "icon": "phone",
         "title": "Contestar y devolver llamadas",
         "desc": "Un asistente con voz atiende fuera de horario, toma recados y te deja todo por escrito en WhatsApp.",
-        "proof": "Orión, mi asistente personal, lo hace todos los días."
+        "proof": "Orión, mi asistente personal, lo hace todos los días.",
+        "href": "proyectos/orion-asistente-personal-con-ia"
       },
       {
         "icon": "doc",
         "title": "Convertir tu operación en manuales",
         "desc": "Un agente entrevista a tu equipo por voz y convierte cada proceso en un manual que la IA puede ejecutar.",
-        "proof": "SOP Express, hoy en un despacho contable de EE. UU."
+        "proof": "SOP Express, hoy en un despacho contable de EE. UU.",
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "icon": "send",
         "title": "Campañas que no se sienten masivas",
         "desc": "CRM y campañas por WhatsApp a miles de contactos, con ritmo seguro, seguimiento y registro en un clic.",
-        "proof": "Lo usa Lumbrera para su masterclass y su diplomado 2027."
+        "proof": "Lo usa Lumbrera para su masterclass y su diplomado 2027.",
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "icon": "wave",
         "title": "Juntas que se vuelven tareas",
         "desc": "Graba, transcribe y saca tareas, responsables y decisiones. Después le preguntas a todas tus reuniones a la vez.",
-        "proof": "Oído, app propia que uso en cada reunión."
+        "proof": "Oído, app propia que uso en cada reunión.",
+        "href": "proyectos/oido-app-transcripcion-reuniones"
       },
       {
         "icon": "film",
         "title": "Contenido en piloto automático",
         "desc": "Una fábrica que escribe, narra con tu voz clonada y edita videos cortos para tus redes.",
-        "proof": "Fábrica de Shorts: un video por menos de US$1."
+        "proof": "Fábrica de Shorts: un video por menos de US$1.",
+        "href": "proyectos/fabrica-de-shorts-con-ia"
       }
-    ]
+    ],
+    "more": "Ver el caso"
   },
   "now": {
     "label": "En qué estoy ahora",
@@ -202,31 +209,31 @@
         "when": "Dic 2026",
         "title": "AI Partner de un despacho contable en EE. UU.",
         "desc": "Documentamos sus procesos con un agente entrevistador y montamos sus agentes sobre las herramientas que ya usa.",
-        "href": ""
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "when": "17 dic 2026",
         "title": "Masterclass «IA para contadores»",
         "desc": "Con Lumbrera, gratis por Zoom: qué delegar hoy a la IA en un despacho.",
-        "href": "https://soylumbrera.com/masterclass"
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "when": "Dic 2026",
         "title": "ContabiCon 2026 · Huatulco",
         "desc": "Taller «Tu oficina, con IA» para dueños de firmas contables: equipos compitiendo en vivo y un juez de IA que valida cada reto.",
-        "href": ""
+        "href": "proyectos/taller-ia-contabicon-2026"
       },
       {
         "when": "Nov 2026",
         "title": "Clase «Piloto automático»",
         "desc": "90 minutos sobre IA y sistemas agénticos para servicios profesionales, con universidades aliadas.",
-        "href": "https://jeshuasalazar.com/piloto-automatico"
+        "href": "proyectos/clase-piloto-automatico"
       },
       {
         "when": "Nov 2026",
         "title": "Sustreator",
         "desc": "Juego multijugador en vivo para eventos: equipos invierten US$1M en energías desde su celular.",
-        "href": "https://vjlstudio.com"
+        "href": "proyectos/sustreator-juego-en-vivo"
       }
     ]
   },
@@ -255,5 +262,8 @@
     "title": "¿Qué proceso te quita más tiempo?",
     "subtitle": "En 20 minutos te digo qué puede hacer un agente por ti. Sin costo.",
     "button": "Agendar diagnóstico gratis"
+  },
+  "solutions": {
+    "label": "Soluciones"
   }
 }

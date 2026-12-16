@@ -83,7 +83,7 @@ export default async function LocalizedLayout({
         alumniOf: { "@type": "CollegeOrUniversity", name: "Instituto Politécnico Nacional", url: "https://www.ipn.mx" },
         address: { "@type": "PostalAddress", addressLocality: "Ciudad de México", addressCountry: "MX" },
         knowsLanguage: ["es", "en", "fr", "de"],
-        knowsAbout: ["Inteligencia artificial", "Agentes de IA", "Automatización de procesos", "IA generativa", "Claude Code", "Social Commerce"],
+        knowsAbout: ["Inteligencia artificial", "Agentes de IA", "AI agents", "Automatización de procesos con IA", "AI process automation", "Agentes de WhatsApp con IA", "IA para despachos contables", "IA generativa", "Claude", "Claude Code", "Implementación de IA en empresas", "Social Commerce"],
       },
       {
         "@type": "WebSite",
@@ -101,7 +101,8 @@ export default async function LocalizedLayout({
         image: `${site.url}/img/og.jpg`,
         email: site.email,
         founder: { "@id": person },
-        areaServed: [{ "@type": "Country", name: "México" }, "Latinoamérica"],
+        areaServed: ["Worldwide", { "@type": "Country", name: "México" }, { "@type": "Country", name: "United States" }, "Latinoamérica"],
+        availableLanguage: ["es", "en"],
         address: { "@type": "PostalAddress", addressLocality: "Ciudad de México", addressCountry: "MX" },
         priceRange: "$$",
         hasOfferCatalog: {

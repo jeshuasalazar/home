@@ -23,72 +23,137 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: p.frontmatter.title,
     description: p.frontmatter.summary,
     alternates: alternates(locale, `/proyectos/${slug}`),
-    openGraph: { type: "article", title: p.frontmatter.title, description: p.frontmatter.summary, url: `/${locale}/proyectos/${slug}` },
+    openGraph: {
+      type: "article",
+      title: p.frontmatter.title,
+      description: p.frontmatter.summary,
+      url: `/${locale}/proyectos/${slug}`,
+      images: [{ url: firstImage(p.content) ?? "/img/og.jpg" }],
+    },
   };
 }
 
-function SimpleMarkdown({ content }: { content: string }) {
-  const lines = content.split("\n");
-  let inList = false;
-
+// Texto en línea: **negritas** y [enlaces](url).
+function Inline({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   return (
-    <div className="space-y-4 text-lg leading-relaxed text-[var(--color-label-2)]">
-      {lines.map((line, idx) => {
-        const trimmed = line.trim();
-        
-        // Skip empty lines or render small spacer
-        if (!trimmed) {
-          inList = false;
-          return <div key={idx} className="h-1" />;
-        }
-
-        // Headers
-        if (trimmed.startsWith("### ")) {
-          inList = false;
+    <>
+      {parts.map((p, i) => {
+        const link = p.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (link) {
+          const external = link[2].startsWith("http");
           return (
-            <h4 key={idx} className="mt-8 text-xl font-semibold tracking-tight text-[var(--color-label)]">
-              {trimmed.slice(4)}
-            </h4>
+            // biome-ignore lint/suspicious/noArrayIndexKey: el orden del texto es fijo
+            <a key={i} href={link[2]} className="prose-link" {...(external ? { target: "_blank", rel: "noopener" } : {})}>
+              {link[1]}
+            </a>
           );
         }
-        if (trimmed.startsWith("## ")) {
-          inList = false;
+        if (p.startsWith("**") && p.endsWith("**")) {
           return (
-            <h3 key={idx} className="mt-12 text-2xl font-semibold tracking-tight text-[var(--color-label)] first:mt-0">
-              {trimmed.slice(3)}
+            // biome-ignore lint/suspicious/noArrayIndexKey: el orden del texto es fijo
+            <strong key={i} className="font-medium text-[var(--color-label)]">
+              {p.slice(2, -2)}
+            </strong>
+          );
+        }
+        return p;
+      })}
+    </>
+  );
+}
+
+type Block =
+  | { kind: "h"; level: number; text: string }
+  | { kind: "p"; text: string }
+  | { kind: "ul"; items: string[] }
+  | { kind: "img"; items: { alt: string; src: string }[] };
+
+const IMG = /^!\[([^\]]*)\]\(([^)\s]+)\)$/;
+
+function parseBlocks(content: string): Block[] {
+  const blocks: Block[] = [];
+  for (const raw of content.split("\n")) {
+    const t = raw.trim();
+    const last = blocks[blocks.length - 1];
+    if (!t) {
+      blocks.push({ kind: "p", text: "" });
+      continue;
+    }
+    const h = t.match(/^(#{1,3}) (.*)$/);
+    const img = t.match(IMG);
+    if (h) blocks.push({ kind: "h", level: h[1].length, text: h[2] });
+    else if (img) {
+      if (last?.kind === "img") last.items.push({ alt: img[1], src: img[2] });
+      else blocks.push({ kind: "img", items: [{ alt: img[1], src: img[2] }] });
+    } else if (t.startsWith("- ")) {
+      if (last?.kind === "ul") last.items.push(t.slice(2));
+      else blocks.push({ kind: "ul", items: [t.slice(2)] });
+    } else blocks.push({ kind: "p", text: t });
+  }
+  return blocks.filter((b) => !(b.kind === "p" && !b.text));
+}
+
+function SimpleMarkdown({ content }: { content: string }) {
+  return (
+    <div className="space-y-5 text-[1.06rem] font-light leading-relaxed text-[var(--color-label-2)]">
+      {parseBlocks(content).map((b, idx) => {
+        const key = `${b.kind}-${idx}`;
+        if (b.kind === "h") {
+          const cls = "mt-12 text-[1.05rem] font-medium uppercase tracking-[0.08em] text-[var(--color-label)] first:mt-0";
+          return b.level <= 2 ? (
+            <h2 key={key} className={cls}>
+              {b.text}
+            </h2>
+          ) : (
+            <h3 key={key} className="mt-8 text-[0.95rem] font-medium uppercase tracking-[0.06em] text-[var(--color-label)]">
+              {b.text}
             </h3>
           );
         }
-        if (trimmed.startsWith("# ")) {
-          inList = false;
+        if (b.kind === "ul") {
           return (
-            <h2 key={idx} className="mt-12 text-3xl font-semibold tracking-tight text-[var(--color-label)]">
-              {trimmed.slice(2)}
-            </h2>
+            <ul key={key} className="grid gap-2.5">
+              {b.items.map((it) => (
+                <li key={it} className="flex items-start gap-3 ps-1">
+                  <span className="live-dot mt-2.5 !size-1.5 shrink-0" aria-hidden="true" />
+                  <span>
+                    <Inline text={it} />
+                  </span>
+                </li>
+              ))}
+            </ul>
           );
         }
-
-        // Unordered lists
-        if (trimmed.startsWith("- ")) {
-          inList = true;
+        if (b.kind === "img") {
+          const tall = b.items.length > 1;
           return (
-            <div key={idx} className="flex items-start gap-3 ps-1">
-              <span className="text-zinc-500 font-mono select-none">&bull;</span>
-              <span>{trimmed.slice(2)}</span>
+            <div key={key} className={`figs ${tall ? "figs-row" : ""}`} style={{ "--n": b.items.length } as React.CSSProperties}>
+              {b.items.map((im) => (
+                <figure key={im.src} className="fig">
+                  <img src={im.src} alt={im.alt} loading="lazy" decoding="async" />
+                  {im.alt && <figcaption>{im.alt}</figcaption>}
+                </figure>
+              ))}
             </div>
           );
         }
-
-        // Paragraph
-        inList = false;
         return (
-          <p key={idx} >
-            {trimmed}
+          <p key={key}>
+            <Inline text={b.text} />
           </p>
         );
       })}
     </div>
   );
+}
+
+function firstImage(content: string): string | null {
+  for (const l of content.split("\n")) {
+    const m = l.trim().match(IMG);
+    if (m) return m[2];
+  }
+  return null;
 }
 
 export default async function ProjectDetailPage({
@@ -118,6 +183,9 @@ export default async function ProjectDetailPage({
                 description: f.summary,
                 inLanguage: locale,
                 dateModified: f.updatedAt,
+                ...(f.year ? { datePublished: `${f.year}` } : {}),
+                image: `${site.url}${firstImage(project.content) ?? "/img/og.jpg"}`,
+                publisher: { "@id": `${site.url}/#jeshua` },
                 author: { "@id": `${site.url}/#jeshua` },
                 mainEntityOfPage: `${site.url}/${locale}/proyectos/${slug}`,
               },

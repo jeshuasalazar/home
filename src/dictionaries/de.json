@@ -161,39 +161,46 @@
         "icon": "chat",
         "title": "Kunden per WhatsApp betreuen",
         "desc": "Ein Agent antwortet, erstellt Angebote und bucht Termine rund um die Uhr. Bei Bedarf übergibt er an einen Menschen und informiert Sie.",
-        "proof": "Im Einsatz bei einem Schulungsanbieter für Steuerberater und in einer Restaurant-Demo."
+        "proof": "Im Einsatz bei einem Schulungsanbieter für Steuerberater und in einer Restaurant-Demo.",
+        "href": "proyectos/agente-whatsapp-con-ia"
       },
       {
         "icon": "phone",
         "title": "Anrufe annehmen und zurückrufen",
         "desc": "Ein Sprachassistent nimmt außerhalb der Geschäftszeiten ab, notiert Nachrichten und schickt Ihnen alles per WhatsApp.",
-        "proof": "Orión, mein persönlicher Assistent, macht das jeden Tag."
+        "proof": "Orión, mein persönlicher Assistent, macht das jeden Tag.",
+        "href": "proyectos/orion-asistente-personal-con-ia"
       },
       {
         "icon": "doc",
         "title": "Abläufe in Handbücher verwandeln",
         "desc": "Ein Agent interviewt Ihr Team per Sprache und macht aus jedem Prozess ein Handbuch, das KI ausführen kann.",
-        "proof": "SOP Express, aktuell in einer US-Steuerkanzlei."
+        "proof": "SOP Express, aktuell in einer US-Steuerkanzlei.",
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "icon": "send",
         "title": "Kampagnen, die nicht nach Masse wirken",
         "desc": "CRM und WhatsApp-Kampagnen an Tausende Kontakte, mit sicherem Tempo, Nachfassen und Anmeldung per Klick.",
-        "proof": "Lumbrera nutzt es für seine Masterclass und den Lehrgang 2027."
+        "proof": "Lumbrera nutzt es für seine Masterclass und den Lehrgang 2027.",
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "icon": "wave",
         "title": "Meetings, die zu Aufgaben werden",
         "desc": "Aufnehmen, transkribieren, Aufgaben, Verantwortliche und Entscheidungen erkennen. Dann alle Meetings auf einmal befragen.",
-        "proof": "Oído, meine eigene App, in jedem Meeting im Einsatz."
+        "proof": "Oído, meine eigene App, in jedem Meeting im Einsatz.",
+        "href": "proyectos/oido-app-transcripcion-reuniones"
       },
       {
         "icon": "film",
         "title": "Content auf Autopilot",
         "desc": "Eine Fabrik, die schreibt, mit Ihrer geklonten Stimme spricht und Kurzvideos schneidet.",
-        "proof": "Shorts-Fabrik: ein Video für unter 1 US$."
+        "proof": "Shorts-Fabrik: ein Video für unter 1 US$.",
+        "href": "proyectos/fabrica-de-shorts-con-ia"
       }
-    ]
+    ],
+    "more": "Fall ansehen"
   },
   "now": {
     "label": "Woran ich gerade arbeite",
@@ -202,31 +209,31 @@
         "when": "Dez. 2026",
         "title": "AI Partner einer US-Steuerkanzlei",
         "desc": "Wir dokumentieren ihre Prozesse mit einem Interview-Agenten und setzen Agenten auf ihre bestehenden Tools.",
-        "href": ""
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "when": "17. Dez. 2026",
         "title": "Masterclass „KI für Steuerberater“",
         "desc": "Mit Lumbrera, kostenlos auf Zoom: was eine Kanzlei heute an KI abgeben kann.",
-        "href": "https://soylumbrera.com/masterclass"
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "when": "Dez. 2026",
         "title": "ContabiCon 2026 · Huatulco",
         "desc": "Workshop „Ihr Büro, mit KI“ für Kanzleiinhaber: Teams im Live-Wettbewerb und eine KI-Jury, die jede Aufgabe prüft.",
-        "href": ""
+        "href": "proyectos/taller-ia-contabicon-2026"
       },
       {
         "when": "Nov. 2026",
         "title": "Kurs „Autopilot“",
         "desc": "90 Minuten über KI und agentische Systeme für freie Berufe, mit Partneruniversitäten.",
-        "href": "https://jeshuasalazar.com/piloto-automatico"
+        "href": "proyectos/clase-piloto-automatico"
       },
       {
         "when": "Nov. 2026",
         "title": "Sustreator",
         "desc": "Ein Live-Multiplayer-Spiel für Events: Teams investieren 1 Mio. US$ in Energie per Smartphone.",
-        "href": "https://vjlstudio.com"
+        "href": "proyectos/sustreator-juego-en-vivo"
       }
     ]
   },
@@ -255,5 +262,8 @@
     "title": "Welcher Prozess kostet Sie am meisten Zeit?",
     "subtitle": "In 20 Minuten sage ich Ihnen, was ein Agent für Sie tun kann. Kostenlos.",
     "button": "Kostenlose Diagnose buchen"
+  },
+  "solutions": {
+    "label": "Lösungen"
   }
 }

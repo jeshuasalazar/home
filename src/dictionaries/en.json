@@ -161,39 +161,46 @@
         "icon": "chat",
         "title": "Serve your customers on WhatsApp",
         "desc": "An agent answers, quotes and books around the clock. When needed, it hands the chat to a person and lets you know.",
-        "proof": "Running for an accounting-training company and in a restaurant demo."
+        "proof": "Running for an accounting-training company and in a restaurant demo.",
+        "href": "proyectos/agente-whatsapp-con-ia"
       },
       {
         "icon": "phone",
         "title": "Answer and return calls",
         "desc": "A voice assistant picks up after hours, takes messages and sends you everything in writing on WhatsApp.",
-        "proof": "Orión, my personal assistant, does it every day."
+        "proof": "Orión, my personal assistant, does it every day.",
+        "href": "proyectos/orion-asistente-personal-con-ia"
       },
       {
         "icon": "doc",
         "title": "Turn your operation into playbooks",
         "desc": "An agent interviews your team by voice and turns each process into a playbook AI can execute.",
-        "proof": "SOP Express, now at a US accounting firm."
+        "proof": "SOP Express, now at a US accounting firm.",
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "icon": "send",
         "title": "Campaigns that don't feel mass",
         "desc": "CRM and WhatsApp campaigns to thousands of contacts, with safe pacing, follow-ups and one-click sign-ups.",
-        "proof": "Lumbrera uses it for its masterclass and 2027 diploma program."
+        "proof": "Lumbrera uses it for its masterclass and 2027 diploma program.",
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "icon": "wave",
         "title": "Meetings that become tasks",
         "desc": "Record, transcribe and extract tasks, owners and decisions. Then ask questions across all your meetings at once.",
-        "proof": "Oído, my own app, used in every meeting."
+        "proof": "Oído, my own app, used in every meeting.",
+        "href": "proyectos/oido-app-transcripcion-reuniones"
       },
       {
         "icon": "film",
         "title": "Content on autopilot",
         "desc": "A factory that writes, narrates with your cloned voice and edits short videos for your channels.",
-        "proof": "Shorts Factory: one video for under US$1."
+        "proof": "Shorts Factory: one video for under US$1.",
+        "href": "proyectos/fabrica-de-shorts-con-ia"
       }
-    ]
+    ],
+    "more": "See the case"
   },
   "now": {
     "label": "What I'm working on now",
@@ -202,31 +209,31 @@
         "when": "Dec 2026",
         "title": "AI Partner for a US accounting firm",
         "desc": "We document their processes with an interviewer agent and deploy agents on top of the tools they already use.",
-        "href": ""
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "when": "Dec 17, 2026",
         "title": "Masterclass “AI for accountants”",
         "desc": "With Lumbrera, free on Zoom: what to delegate to AI in a firm today.",
-        "href": "https://soylumbrera.com/masterclass"
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "when": "Dec 2026",
         "title": "ContabiCon 2026 · Huatulco",
         "desc": "Workshop “Your office, with AI” for accounting-firm owners: teams competing live and an AI judge validating every challenge.",
-        "href": ""
+        "href": "proyectos/taller-ia-contabicon-2026"
       },
       {
         "when": "Nov 2026",
         "title": "“Autopilot” class",
         "desc": "90 minutes on AI and agentic systems for professional services, with partner universities.",
-        "href": "https://jeshuasalazar.com/piloto-automatico"
+        "href": "proyectos/clase-piloto-automatico"
       },
       {
         "when": "Nov 2026",
         "title": "Sustreator",
         "desc": "A live multiplayer game for events: teams invest US$1M in energy from their phones.",
-        "href": "https://vjlstudio.com"
+        "href": "proyectos/sustreator-juego-en-vivo"
       }
     ]
   },
@@ -255,5 +262,8 @@
     "title": "Which process eats most of your time?",
     "subtitle": "In 20 minutes I'll tell you what an agent can do for you. Free.",
     "button": "Book a free discovery call"
+  },
+  "solutions": {
+    "label": "Solutions"
   }
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { soluciones } from "@/content/soluciones";
 import { locales } from "@/lib/i18n";
 
 const names: Record<string, string> = { es: "Español", en: "English", fr: "Français", de: "Deutsch", ar: "العربية", zh: "中文" };
@@ -12,6 +13,16 @@ export default function Footer({ locale, dict }: FooterProps) {
   return (
     <footer className="col pb-28 pt-16 text-center sm:pb-14">
       <p className="mono text-[0.72rem] uppercase tracking-[0.18em] text-[var(--color-label-2)]">{dict.tagline}</p>
+      <nav aria-label="Soluciones" className="mono mx-auto mt-8 flex max-w-xl flex-wrap justify-center gap-x-4 gap-y-2 text-[0.66rem] uppercase tracking-[0.08em]">
+        {soluciones.map((x) => {
+          const l = locale === "es" ? "es" : "en";
+          return (
+            <a key={x.key} href={`/${l}/${x[l].slug}`} className="text-[var(--color-label-3)] hover:text-[var(--color-label-2)]">
+              {x[l].eyebrow}
+            </a>
+          );
+        })}
+      </nav>
       <nav aria-label="Idioma" className="mono mt-8 flex flex-wrap justify-center gap-x-4 gap-y-2 text-[0.7rem] uppercase tracking-[0.08em]">
         {locales.map((l) => (
           <Link

@@ -5,6 +5,7 @@ import Clock from "@/components/Clock";
 import CodeScene from "@/components/CodeScene";
 import { Chat, Chevron, Doc, Film, LinkedIn, Mail, Phone, Send, Wave } from "@/components/Icons";
 import { getDictionary, type Locale } from "@/lib/i18n";
+import { soluciones } from "@/content/soluciones";
 import { bookingHref, type ServiceId, site } from "@/lib/site";
 
 // Escenas de Trabajo: imagen base en gris + lugar para el HUD.
@@ -152,17 +153,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             {d.uses.items.map((u) => {
               const Icon = useIcons[u.icon as keyof typeof useIcons];
               return (
-                <li key={u.title} className="use">
-                  <span className="tile">
-                    <Icon className="size-[1.1rem]" />
-                  </span>
-                  <p className="text-[0.92rem] font-medium uppercase leading-snug tracking-[0.05em]">
-                    {u.title}
-                  </p>
-                  <p className="text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">
-                    {u.desc}
-                  </p>
-                  <p className="proof">{u.proof}</p>
+                <li key={u.title}>
+                  <a href={`/${locale}/${u.href}`} className="use h-full">
+                    <span className="tile">
+                      <Icon className="size-[1.1rem]" />
+                    </span>
+                    <span className="block text-[0.92rem] font-medium uppercase leading-snug tracking-[0.05em]">{u.title}</span>
+                    <span className="block text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">{u.desc}</span>
+                    <span className="proof block">{u.proof}</span>
+                    <span className="mono flex items-center gap-1 text-[0.66rem] uppercase tracking-[0.12em] text-[var(--color-label)]">
+                      {d.uses.more} <Chevron className="chev size-3.5" />
+                    </span>
+                  </a>
                 </li>
               );
             })}
@@ -181,18 +183,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   {n.when}
                 </p>
                 <p className="mt-1 text-[0.95rem] font-medium uppercase leading-snug tracking-[0.04em]">
-                  {n.href ? (
-                    <a
-                      href={n.href}
-                      target="_blank"
-                      rel="noopener"
-                      className="prose-link"
-                    >
-                      {n.title} ↗
-                    </a>
-                  ) : (
-                    n.title
-                  )}
+                  <a href={`/${locale}/${n.href}`} className="prose-link">
+                    {n.title}
+                  </a>
                 </p>
                 <p className="mt-1 text-[0.92rem] font-light leading-relaxed text-[var(--color-label-2)]">
                   {n.desc}
@@ -320,6 +313,24 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </ul>
           </div>
         </section>
+        {/* Soluciones: una página por servicio */}
+        <nav aria-labelledby="soluciones" className="reveal">
+          <h2 id="soluciones" className="label mb-3 px-1">
+            <span className="text-[var(--color-label-2)]">08</span> {d.solutions.label}
+          </h2>
+          <ul className="flex flex-wrap gap-2">
+            {soluciones.map((x) => {
+              const l = locale === "es" ? "es" : "en";
+              return (
+                <li key={x.key}>
+                  <a href={`/${l}/${x[l].slug}`} className="chip hover:text-[var(--color-label)]">
+                    {x[l].eyebrow}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
         {/* Cierre */}
         <section aria-labelledby="cierre" className="reveal cta-final">
           <h2

@@ -458,7 +458,9 @@
     border-radius: 0.625rem;
     background: var(--color-fill);
     box-shadow: inset 0 0 0 1px var(--color-sep);
+    transition: background-color 0.2s, box-shadow 0.3s;
   }
+  .use:hover { background: rgb(255 255 255 / 0.065); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18); }
   .proof {
     margin-top: auto;
     padding-top: 0.6rem;
@@ -500,6 +502,23 @@
     background: radial-gradient(120% 140% at 50% 0%, rgb(255 255 255 / 0.09), transparent 70%), var(--color-fill);
     box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12);
   }
+
+  /* Artículos: capturas con pie de foto */
+  .figs { display: grid; gap: 0.75rem; margin-block: 1.75rem; }
+  .figs-row { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: start; }
+  @media (max-width: 36rem) { .figs-row { grid-template-columns: repeat(min(var(--n), 2), minmax(0, 1fr)); } }
+  .fig { margin: 0; }
+  .fig img { display: block; width: 100%; height: auto; border-radius: 0.625rem; box-shadow: inset 0 0 0 1px var(--color-sep), 0 20px 50px -25px #000; background: var(--color-fill); }
+  .fig figcaption { margin-top: 0.5rem; font-family: var(--font-mono); font-size: 0.66rem; line-height: 1.45; color: var(--color-label-3); }
+
+  /* Preguntas frecuentes */
+  .faq { position: relative; }
+  .faq + .faq { border-top: 1px solid var(--color-sep); }
+  .faq summary { cursor: pointer; list-style: none; padding: 1rem 2.5rem 1rem 1rem; font-size: 0.95rem; font-weight: 500; line-height: 1.4; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; inset-inline-end: 1rem; top: 0.9rem; color: var(--color-label-3); font-family: var(--font-mono); }
+  .faq[open] summary::after { content: "−"; }
+  .faq p { padding: 0 1rem 1rem; font-size: 0.95rem; font-weight: 300; line-height: 1.6; color: var(--color-label-2); }
 
   .prose-link {
     color: var(--color-label);
