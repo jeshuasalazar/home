@@ -1,0 +1,45 @@
+---
+title: "AI WhatsApp agent that answers, quotes and books 24/7"
+summary: "How I build AI WhatsApp agents for businesses: they reply in seconds, quote, book, and hand the chat to a person when needed."
+year: 2026
+status: published
+role: "Design, development and production rollout"
+problem: "Businesses lose sales because nobody answers WhatsApp after hours or replies take hours."
+outcomes:
+  - "Replies in seconds, at any hour."
+  - "Hand-off to a person with an instant alert to the owner."
+  - "Owner panel inside WhatsApp: pause, take over and close chats."
+technologies:
+  - "Claude"
+  - "WhatsApp Business API"
+  - "Kapso"
+  - "Railway"
+featured: false
+order: 10
+updatedAt: "2026-12-16"
+---
+
+## The challenge
+
+For most businesses, WhatsApp is the front desk. If nobody replies in the first minutes, the customer writes to a competitor. Hiring someone 24/7 isn't viable for a small business.
+
+## The solution
+
+An AI agent connected to the official WhatsApp Business API that knows the menu or catalog, prices, hours and policies. It answers, quotes and books; when a question goes beyond what it knows, or the customer asks for a human, it **hands the chat to a person** and alerts the owner on WhatsApp.
+
+![How the agent works: the customer writes, the agent answers and books, and hands off to a person when needed.](/img/articulos/diagrama-whatsapp-en.webp)
+
+To show it I built **Brasero 54**, a demo restaurant with its own website and agent. The site has a button to ask the assistant, and the agent takes group bookings and orders.
+
+![Brasero 54 demo website, with access to the WhatsApp assistant.](/img/articulos/brasero-sitio.webp)
+![Mobile version: book, see the menu or chat on WhatsApp.](/img/articulos/brasero-movil.webp)
+
+## What makes it reliable
+
+- **Owner panel on WhatsApp**: type *panel* to test the agent as a customer, see pending chats, pause or take over a conversation.
+- **Behavior tests** against the real model before every change: hours, prices, hand-offs.
+- **Short memory and caching** so each reply costs cents.
+
+## Where it already works
+
+The same pattern serves the students of an accounting-training company and was the live demo at the ContabiCon 2026 workshop. If you want one for your business, start with a [free discovery call](https://cal.com/jeshuasalazar/diagnostico).

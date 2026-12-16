@@ -161,39 +161,46 @@
         "icon": "chat",
         "title": "在 WhatsApp 上服务客户",
         "desc": "智能体全天候回复、报价和预约；必要时转给真人并通知你。",
-        "proof": "已为一家会计培训机构运行，并用于餐厅演示。"
+        "proof": "已为一家会计培训机构运行，并用于餐厅演示。",
+        "href": "proyectos/agente-whatsapp-con-ia"
       },
       {
         "icon": "phone",
         "title": "接听并回拨电话",
         "desc": "语音助手在非工作时间接听、记录留言，并通过 WhatsApp 发给你文字记录。",
-        "proof": "我的私人助理 Orión 每天都在做。"
+        "proof": "我的私人助理 Orión 每天都在做。",
+        "href": "proyectos/orion-asistente-personal-con-ia"
       },
       {
         "icon": "doc",
         "title": "把运营变成操作手册",
         "desc": "智能体通过语音访谈你的团队，把每个流程变成 AI 可执行的手册。",
-        "proof": "SOP Express，目前用于一家美国会计师事务所。"
+        "proof": "SOP Express，目前用于一家美国会计师事务所。",
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "icon": "send",
         "title": "不像群发的营销活动",
         "desc": "CRM 与 WhatsApp 活动触达数千联系人，节奏安全、自动跟进、一键报名。",
-        "proof": "Lumbrera 用它推广大师课和 2027 文凭课程。"
+        "proof": "Lumbrera 用它推广大师课和 2027 文凭课程。",
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "icon": "wave",
         "title": "会议自动变成任务",
         "desc": "录音、转写并提取任务、负责人和决策，还能一次性检索所有会议。",
-        "proof": "Oído，我自己的应用，每次会议都在用。"
+        "proof": "Oído，我自己的应用，每次会议都在用。",
+        "href": "proyectos/oido-app-transcripcion-reuniones"
       },
       {
         "icon": "film",
         "title": "内容自动生产",
         "desc": "一座内容工厂：写脚本、用你的克隆声音配音并剪辑短视频。",
-        "proof": "短视频工厂：每条成本不到 1 美元。"
+        "proof": "短视频工厂：每条成本不到 1 美元。",
+        "href": "proyectos/fabrica-de-shorts-con-ia"
       }
-    ]
+    ],
+    "more": "查看案例"
   },
   "now": {
     "label": "我正在做的事",
@@ -202,31 +209,31 @@
         "when": "2026 年 12 月",
         "title": "美国会计师事务所的 AI 合作伙伴",
         "desc": "用访谈型智能体梳理他们的流程，并在现有工具上部署智能体。",
-        "href": ""
+        "href": "proyectos/sop-express-despacho-contable"
       },
       {
         "when": "2026 年 12 月 17 日",
         "title": "大师课「会计师的 AI」",
         "desc": "与 Lumbrera 合作，Zoom 免费：事务所今天可以交给 AI 的工作。",
-        "href": "https://soylumbrera.com/masterclass"
+        "href": "proyectos/campanas-whatsapp-crm-lumbrera"
       },
       {
         "when": "2026 年 12 月",
         "title": "ContabiCon 2026 · 瓦图尔科",
         "desc": "为会计事务所负责人举办「AI 加持的办公室」工作坊：团队现场竞赛，AI 评委验证每项挑战。",
-        "href": ""
+        "href": "proyectos/taller-ia-contabicon-2026"
       },
       {
         "when": "2026 年 11 月",
         "title": "「自动驾驶」课程",
         "desc": "面向专业服务的 90 分钟 AI 与智能体系统课程，与合作大学共同开展。",
-        "href": "https://jeshuasalazar.com/piloto-automatico"
+        "href": "proyectos/clase-piloto-automatico"
       },
       {
         "when": "2026 年 11 月",
         "title": "Sustreator",
         "desc": "活动用的实时多人游戏：各队用手机投资 100 万美元于能源。",
-        "href": "https://vjlstudio.com"
+        "href": "proyectos/sustreator-juego-en-vivo"
       }
     ]
   },
@@ -255,5 +262,8 @@
     "title": "哪个流程最耗你的时间？",
     "subtitle": "20 分钟内告诉你智能体能为你做什么。免费。",
     "button": "预约免费诊断"
+  },
+  "solutions": {
+    "label": "解决方案"
   }
 }
