@@ -8,13 +8,14 @@
     "contact": "联系"
   },
   "hero": {
-    "role": "aiLearning 联合创始人兼 CTO · Space Gray MX 创始人",
-    "tagline_a": "我打造 AI 智能体团队，",
-    "tagline_b": "像员工一样工作。",
+    "role": "AI 合作伙伴 · aiLearning 联合创始人兼 CTO · Space Gray MX 创始人",
+    "tagline_a": "我让 AI 在你的企业里",
+    "tagline_b": "真正干活。",
     "cta_book": "预约通话",
     "copy_email": "复制邮箱",
     "copied": "邮箱已复制",
-    "location": "墨西哥城"
+    "location": "墨西哥城",
+    "sub": "我设计、搭建并运营 AI 智能体：服务你的客户、梳理你的流程、处理重复性工作。数周内上线，结果可衡量。"
   },
   "about": {
     "label": "关于",
@@ -41,8 +42,8 @@
       },
       {
         "id": "implementacion",
-        "name": "定制智能体团队",
-        "desc": "4–8 周 · 上线运行，并培训你的团队"
+        "name": "AI 合作伙伴：定制智能体",
+        "desc": "4–8 周 + 月度服务 · 上线并每月改进"
       },
       {
         "id": "conferencia",
@@ -131,5 +132,128 @@
     "tagline": "AI 智能体是新一代员工。",
     "rights": "墨西哥制造。",
     "privacy": "隐私"
+  },
+  "proof": {
+    "items": [
+      {
+        "value": "114",
+        "label": "节课程 2 天内由智能体发布"
+      },
+      {
+        "value": "×30",
+        "label": "Space Gray MX 3 个月销售增长"
+      },
+      {
+        "value": "−66%",
+        "label": "PEMEX 运营负荷"
+      },
+      {
+        "value": "2,000+",
+        "label": "现场观众"
+      }
+    ]
+  },
+  "uses": {
+    "label": "AI 能为你的企业做什么",
+    "intro": "不是设想，而是我已经搭建并在运行的系统。",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "在 WhatsApp 上服务客户",
+        "desc": "智能体全天候回复、报价和预约；必要时转给真人并通知你。",
+        "proof": "已为一家会计培训机构运行，并用于餐厅演示。"
+      },
+      {
+        "icon": "phone",
+        "title": "接听并回拨电话",
+        "desc": "语音助手在非工作时间接听、记录留言，并通过 WhatsApp 发给你文字记录。",
+        "proof": "我的私人助理 Orión 每天都在做。"
+      },
+      {
+        "icon": "doc",
+        "title": "把运营变成操作手册",
+        "desc": "智能体通过语音访谈你的团队，把每个流程变成 AI 可执行的手册。",
+        "proof": "SOP Express，目前用于一家美国会计师事务所。"
+      },
+      {
+        "icon": "send",
+        "title": "不像群发的营销活动",
+        "desc": "CRM 与 WhatsApp 活动触达数千联系人，节奏安全、自动跟进、一键报名。",
+        "proof": "Lumbrera 用它推广大师课和 2027 文凭课程。"
+      },
+      {
+        "icon": "wave",
+        "title": "会议自动变成任务",
+        "desc": "录音、转写并提取任务、负责人和决策，还能一次性检索所有会议。",
+        "proof": "Oído，我自己的应用，每次会议都在用。"
+      },
+      {
+        "icon": "film",
+        "title": "内容自动生产",
+        "desc": "一座内容工厂：写脚本、用你的克隆声音配音并剪辑短视频。",
+        "proof": "短视频工厂：每条成本不到 1 美元。"
+      }
+    ]
+  },
+  "now": {
+    "label": "我正在做的事",
+    "items": [
+      {
+        "when": "2026 年 12 月",
+        "title": "美国会计师事务所的 AI 合作伙伴",
+        "desc": "用访谈型智能体梳理他们的流程，并在现有工具上部署智能体。",
+        "href": ""
+      },
+      {
+        "when": "2026 年 12 月 17 日",
+        "title": "大师课「会计师的 AI」",
+        "desc": "与 Lumbrera 合作，Zoom 免费：事务所今天可以交给 AI 的工作。",
+        "href": "https://soylumbrera.com/masterclass"
+      },
+      {
+        "when": "2026 年 12 月",
+        "title": "ContabiCon 2026 · 瓦图尔科",
+        "desc": "为会计事务所负责人举办「AI 加持的办公室」工作坊：团队现场竞赛，AI 评委验证每项挑战。",
+        "href": ""
+      },
+      {
+        "when": "2026 年 11 月",
+        "title": "「自动驾驶」课程",
+        "desc": "面向专业服务的 90 分钟 AI 与智能体系统课程，与合作大学共同开展。",
+        "href": "https://jeshuasalazar.com/piloto-automatico"
+      },
+      {
+        "when": "2026 年 11 月",
+        "title": "Sustreator",
+        "desc": "活动用的实时多人游戏：各队用手机投资 100 万美元于能源。",
+        "href": "https://vjlstudio.com"
+      }
+    ]
+  },
+  "method": {
+    "label": "我的工作方式",
+    "steps": [
+      {
+        "title": "诊断",
+        "desc": "20 分钟，免费。找出最耗时间或金钱的流程。"
+      },
+      {
+        "title": "智能体蓝图",
+        "desc": "设计你需要的智能体、所用工具以及能节省多少。"
+      },
+      {
+        "title": "搭建",
+        "desc": "4–8 周。正式上线，连接现有工具，并培训你的团队。"
+      },
+      {
+        "title": "AI 合作伙伴",
+        "desc": "按月维护、衡量并持续改进你的智能体。"
+      }
+    ]
+  },
+  "cta": {
+    "title": "哪个流程最耗你的时间？",
+    "subtitle": "20 分钟内告诉你智能体能为你做什么。免费。",
+    "button": "预约免费诊断"
   }
 }

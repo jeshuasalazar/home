@@ -66,3 +66,32 @@ export const Close = (p: P) => (
     <path d="M6 6l12 12M18 6 6 18" />
   </svg>
 );
+export const Chat = (p: P) => (
+  <svg {...base} {...p} aria-hidden="true">
+    <path d="M4 18.5 5.3 15A8 8 0 1 1 8.6 18z" />
+    <path d="M9 10.5h6M9 13.5h4" />
+  </svg>
+);
+export const Doc = (p: P) => (
+  <svg {...base} {...p} aria-hidden="true">
+    <path d="M6 3h8l4 4v14H6z" />
+    <path d="M14 3v4h4M9 12h6M9 16h6" />
+  </svg>
+);
+export const Send = (p: P) => (
+  <svg {...base} {...p} aria-hidden="true">
+    <path d="m21 3-9.5 18-2.5-8-6-3z" />
+    <path d="m9 13 12-10" />
+  </svg>
+);
+export const Wave = (p: P) => (
+  <svg {...base} {...p} aria-hidden="true">
+    <path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0" />
+  </svg>
+);
+export const Film = (p: P) => (
+  <svg {...base} {...p} aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="2" />
+    <path d="m10 9 5 3-5 3z" />
+  </svg>
+);

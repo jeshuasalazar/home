@@ -1,25 +1,26 @@
 {
   "meta": {
-    "title": "Jeshua Salazar · AI Consultant and AI Agent Teams in Mexico",
-    "description": "Jeshua Salazar, co-founder and CTO of aiLearning and founder of Space Gray MX. I take AI to production inside companies: agents, integrations and measurable results. Talks and consulting from Mexico City."
+    "title": "Jeshua Salazar · I put AI to work inside your business | AI agents",
+    "description": "Jeshua Salazar designs, builds and runs AI agents for companies: 24/7 WhatsApp, phone calls, documented processes, campaigns and content. AI Partner, co-founder of aiLearning and speaker based in Mexico."
   },
   "nav": {
     "home": "Home",
     "contact": "Contact"
   },
   "hero": {
-    "role": "Co-founder and CTO of aiLearning · Founder of Space Gray MX",
-    "tagline_a": "I build teams of AI agents",
-    "tagline_b": "that work like employees.",
+    "role": "AI Partner · Co-founder and CTO of aiLearning · Founder of Space Gray MX",
+    "tagline_a": "I put AI to work",
+    "tagline_b": "inside your business.",
     "cta_book": "Book a call",
     "copy_email": "Copy email",
     "copied": "Email copied",
-    "location": "Mexico City"
+    "location": "Mexico City",
+    "sub": "I design, build and run AI agents that serve your customers, document your processes and handle the repetitive work. In production within weeks, with results you can measure."
   },
   "about": {
     "label": "About",
     "paragraphs": [
-      "I take AI to production inside companies. I sit with executives to find the highest-value workflow, design the integration, orchestrate models and agents with rules that make every result auditable, and measure the return in weeks, not months.",
+      "I take AI to production inside companies. I sit with owners and executives to find the highest-value workflow, design the integration, orchestrate models and agents with rules that make every result auditable, and measure the return in weeks, not months.",
       "I'm an entrepreneur. I co-founded [aiLearning](https://ailearning.mx), the AI learning platform made in Mexico, run by three people and a team of agents; there, a multi-model pipeline shipped 114 lessons in 2 days. I founded Space Gray MX, a marketplace for certified MacBooks that grew sales 30x in 3 months. And I give talks on how to lead agents.",
       "Before that, at PEMEX headquarters, I turned operational needs into requirements with generative AI and the team cut its workload by 66%. I was a Talent Land ambassador in front of audiences of 2,000+. I'm an IPN graduate and I work in Spanish and English."
     ]
@@ -41,8 +42,8 @@
       },
       {
         "id": "implementacion",
-        "name": "Custom agent team",
-        "desc": "4–8 weeks · in production, with your team trained"
+        "name": "AI Partner: custom agents",
+        "desc": "4–8 weeks + monthly plan · in production and improving every month"
       },
       {
         "id": "conferencia",
@@ -131,5 +132,128 @@
     "tagline": "AI agents are the new employees.",
     "rights": "Made in Mexico.",
     "privacy": "Privacy"
+  },
+  "proof": {
+    "items": [
+      {
+        "value": "114",
+        "label": "lessons shipped in 2 days with agents"
+      },
+      {
+        "value": "30×",
+        "label": "sales in 3 months at Space Gray MX"
+      },
+      {
+        "value": "−66%",
+        "label": "operational workload at PEMEX"
+      },
+      {
+        "value": "2,000+",
+        "label": "people in the audience"
+      }
+    ]
+  },
+  "uses": {
+    "label": "What AI can do in your business",
+    "intro": "Not ideas: systems I have already built and that are running.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "Serve your customers on WhatsApp",
+        "desc": "An agent answers, quotes and books around the clock. When needed, it hands the chat to a person and lets you know.",
+        "proof": "Running for an accounting-training company and in a restaurant demo."
+      },
+      {
+        "icon": "phone",
+        "title": "Answer and return calls",
+        "desc": "A voice assistant picks up after hours, takes messages and sends you everything in writing on WhatsApp.",
+        "proof": "Orión, my personal assistant, does it every day."
+      },
+      {
+        "icon": "doc",
+        "title": "Turn your operation into playbooks",
+        "desc": "An agent interviews your team by voice and turns each process into a playbook AI can execute.",
+        "proof": "SOP Express, now at a US accounting firm."
+      },
+      {
+        "icon": "send",
+        "title": "Campaigns that don't feel mass",
+        "desc": "CRM and WhatsApp campaigns to thousands of contacts, with safe pacing, follow-ups and one-click sign-ups.",
+        "proof": "Lumbrera uses it for its masterclass and 2027 diploma program."
+      },
+      {
+        "icon": "wave",
+        "title": "Meetings that become tasks",
+        "desc": "Record, transcribe and extract tasks, owners and decisions. Then ask questions across all your meetings at once.",
+        "proof": "Oído, my own app, used in every meeting."
+      },
+      {
+        "icon": "film",
+        "title": "Content on autopilot",
+        "desc": "A factory that writes, narrates with your cloned voice and edits short videos for your channels.",
+        "proof": "Shorts Factory: one video for under US$1."
+      }
+    ]
+  },
+  "now": {
+    "label": "What I'm working on now",
+    "items": [
+      {
+        "when": "Dec 2026",
+        "title": "AI Partner for a US accounting firm",
+        "desc": "We document their processes with an interviewer agent and deploy agents on top of the tools they already use.",
+        "href": ""
+      },
+      {
+        "when": "Dec 17, 2026",
+        "title": "Masterclass “AI for accountants”",
+        "desc": "With Lumbrera, free on Zoom: what to delegate to AI in a firm today.",
+        "href": "https://soylumbrera.com/masterclass"
+      },
+      {
+        "when": "Dec 2026",
+        "title": "ContabiCon 2026 · Huatulco",
+        "desc": "Workshop “Your office, with AI” for accounting-firm owners: teams competing live and an AI judge validating every challenge.",
+        "href": ""
+      },
+      {
+        "when": "Nov 2026",
+        "title": "“Autopilot” class",
+        "desc": "90 minutes on AI and agentic systems for professional services, with partner universities.",
+        "href": "https://jeshuasalazar.com/piloto-automatico"
+      },
+      {
+        "when": "Nov 2026",
+        "title": "Sustreator",
+        "desc": "A live multiplayer game for events: teams invest US$1M in energy from their phones.",
+        "href": "https://vjlstudio.com"
+      }
+    ]
+  },
+  "method": {
+    "label": "How I work",
+    "steps": [
+      {
+        "title": "Discovery",
+        "desc": "20 min, free. We find the process that costs you the most time or money."
+      },
+      {
+        "title": "Agent map",
+        "desc": "I design which agents you need, with which tools, and how much you'll save."
+      },
+      {
+        "title": "Build",
+        "desc": "4–8 weeks. In production, connected to what you already use, with your team trained."
+      },
+      {
+        "title": "AI Partner",
+        "desc": "A monthly plan to maintain, measure and improve your agents month after month."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Which process eats most of your time?",
+    "subtitle": "In 20 minutes I'll tell you what an agent can do for you. Free.",
+    "button": "Book a free discovery call"
   }
 }
