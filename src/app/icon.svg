@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="l" x1="0" x2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#fff"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="g"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#050506"/>
-  <ellipse cx="32" cy="40" rx="24" ry="5" fill="url(#g)"/>
-  <rect x="8" y="39" width="48" height="2" rx="1" fill="url(#l)"/>
-  <circle cx="32" cy="24" r="4.5" fill="#e8ebf0"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#050507"/><g transform="translate(5 17) scale(.083)"><path d="M318 145C312 190 250 250 190 305C140 352 90 385 62 398C48 405 52 412 68 407C120 392 160 330 210 300C280 258 360 232 420 205C460 186 490 165 505 145C512 134 522 132 523 140C524 152 500 168 482 182C455 210 430 255 405 285C380 312 330 330 305 345C290 355 292 364 310 360C345 352 372 289 425 289L636 289" fill="none" stroke="#f5f4f0" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="667" cy="289" r="32" fill="#d9b26f"/></g></svg>

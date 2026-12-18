@@ -1,3 +1,4 @@
+import { Firma } from "./Firma";
 import Link from "next/link";
 import { soluciones } from "@/content/soluciones";
 import { locales } from "@/lib/i18n";
@@ -36,7 +37,8 @@ export default function Footer({ locale, dict }: FooterProps) {
           </Link>
         ))}
       </nav>
-      <p className="mono mt-6 text-[0.66rem] uppercase tracking-[0.08em] text-[var(--color-label-3)]">
+      <Firma height={22} className="mx-auto mt-8 text-[var(--color-label-2)]" />
+      <p className="mono mt-5 text-[0.66rem] uppercase tracking-[0.08em] text-[var(--color-label-3)]">
         © {new Date().getFullYear()} Jeshua Salazar · {dict.rights} ·{" "}
         <Link href={`/${locale}/privacidad`} className="hover:text-[var(--color-label-2)]">
           {dict.privacy}
