@@ -1,6 +1,12 @@
 // Firma «JS» de Jeshua Salazar: base horizontal con punto de cierre («lo que empezamos, lo cerramos»).
 // Misma identidad que el portal de clientes AI Partner (jeshuasalazar.com/portal).
-export function Firma({ height = 28, className = "" }: { height?: number; className?: string }) {
+export function Firma({
+  height = 28,
+  className = "",
+}: {
+  height?: number;
+  className?: string;
+}) {
   return (
     <svg
       viewBox="40 125 645 295"
