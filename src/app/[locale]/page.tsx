@@ -1,3 +1,4 @@
+import { Firma } from "@/components/Firma";
 import { siClaude, siCloudflare, siDocker, siGithub, siNextdotjs, siPostgresql, siPython, siStripe, siSupabase } from "simple-icons";
 import Actions from "@/components/Actions";
 import { serviceIcons } from "@/components/serviceMeta";
@@ -86,7 +87,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </picture>
         </div>
 
-        <h1 className="enter caps mt-6 ps-[0.3em] text-[1.05rem] font-semibold tracking-[0.3em]" style={vars({ "--i": 2 })}>
+        <Firma height={40} className="enter mt-7 text-[var(--color-label)]" />
+        <h1 className="enter caps mt-4 ps-[0.3em] text-[1.05rem] font-semibold tracking-[0.3em]" style={vars({ "--i": 2 })}>
           Jeshua Salazar
         </h1>
         <p className="enter mono mt-1.5 text-[0.72rem] text-[var(--color-label-3)]" style={vars({ "--i": 2 })}>
